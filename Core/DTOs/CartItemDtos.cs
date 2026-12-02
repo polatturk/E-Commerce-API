@@ -10,5 +10,8 @@ namespace Core.DTOs
 
     public record CartItemUpdateDto(Guid Id, int Quantity);
 
-    public record CartItemResponseDto(Guid Id, Guid ProductId, string ProductName, string ImageUrl, int Quantity, decimal UnitPrice, decimal TotalPrice);
+    public record CartItemResponseDto(Guid Id,Guid ProductId,string ProductName,List<string> ImageUrls,int Quantity,decimal UnitPrice)
+    {
+        public decimal TotalPrice => UnitPrice * Quantity;
+    }
 }

@@ -12,9 +12,7 @@ namespace Core.Entities
         public string? Description { get; set; }
         public decimal Price { get; set; }
         public int StockQuantity { get; set; }
-        public string ImageUrl { get; set; }
-        public bool IsActive { get; set; }
-
+        public List<string> ImageUrls { get; set; } = new();
         public Guid CategoryId { get; set; } 
         public Category Category { get; set; }
 

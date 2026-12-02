@@ -107,11 +107,10 @@ namespace E_Commerce_API
             });
 
             app.UseHttpsRedirection();
-
+            app.UseStaticFiles();
             app.UseCors("AllowAll");
 
             app.UseAuthentication();
-            app.UseDeveloperExceptionPage();
             app.UseAuthorization();
 
             app.MapControllers();

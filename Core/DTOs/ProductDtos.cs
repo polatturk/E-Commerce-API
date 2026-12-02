@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Core.DTOs
 {
-    public record ProductCreateDto(string Name, string? Description, decimal Price, int StockQuantity, string ImageUrl, Guid CategoryId);
+    public record ProductCreateDto(string Name, string? Description, decimal Price, int StockQuantity, List<string> ImageUrls, Guid CategoryId);
 
-    public record ProductUpdateDto(Guid Id, string Name, string? Description, decimal Price, int StockQuantity, string ImageUrl, Guid CategoryId);
+    public record ProductUpdateDto(Guid Id, string Name, string? Description, decimal Price, int StockQuantity, List<string> ImageUrls, Guid CategoryId);
 
-    public record ProductResponseDto(Guid Id, string Name, string? Description, decimal Price, int StockQuantity, string ImageUrl, string CategoryName);
+    public record ProductResponseDto(Guid Id, string Name, string? Description, decimal Price, int StockQuantity, List<string> ImageUrls, string CategoryName);
 }
